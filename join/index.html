@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کامیونیتی‌ات رو به نیل بیار</title>
+<link rel="stylesheet" href="../src/styles/tokens.css">
+<link rel="stylesheet" href="../src/styles/fonts.css">
+<link rel="stylesheet" href="../src/styles/base.css">
+<link rel="stylesheet" href="../src/pages/join/join.css">
+<script type="module" src="../src/pages/join/main.js"></script>
+</head>
+<body>
+<div class="page fp">
+  <header class="hdr">
+    <div class="hdr-in">
+      <a class="logo" href="../" aria-label="نیل، صفحه‌ی اصلی"><img src="../src/assets/images/logo-black.svg" alt=""></a>
+      <a class="nl" href="../"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>بازگشت به خانه</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="head">
+      <h1>پیوستن به نیل</h1>
+      <p>لطفاً به سؤالات زیر دربارهٔ کامیونیتی‌تان پاسخ دهید، با شما تماس می‌گیریم.</p>
+    </div>
+
+    <form novalidate>
+      <div class="row2">
+        <div class="fld">
+          <label class="lbl" for="f-name">نام و نام خانوادگی</label>
+          <input class="inp" id="f-name" name="name" type="text" autocomplete="name" placeholder="مثلاً سارا محمدی">
+          <p class="msg" id="f-name-error" hidden>نامت رو بنویس.</p>
+        </div>
+        <div class="fld">
+          <label class="lbl" for="f-phone">شماره موبایل</label>
+          <input class="inp" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="۰۹۱۲ ۰۰۰ ۰۰۰۰">
+          <p class="msg" id="f-phone-error" hidden>یک شماره موبایل معتبر بنویس.</p>
+        </div>
+      </div>
+      <div class="fld">
+        <label class="lbl" for="f-email">ایمیل <small>(اختیاری)</small></label>
+        <input class="inp" id="f-email" name="email" type="text" inputmode="email" autocomplete="email" placeholder="name@example.com" dir="ltr">
+      </div>
+      <div class="fld">
+        <label class="lbl" for="f-comm">نام کامیونیتی</label>
+        <input class="inp" id="f-comm" name="community" type="text" placeholder="اسمی که افراد، کامیونیتی شما را به آن می‌شناسند.">
+        <p class="msg" id="f-comm-error" hidden>نام کامیونیتی‌ات رو بنویس.</p>
+      </div>
+      <div class="fld">
+        <span class="lbl" id="l-topic">حوزه‌ٔ کامیونیتی</span>
+        <div class="chips" role="group" aria-labelledby="l-topic" data-choice="topic" data-toggle>
+          <button type="button" class="chip" aria-pressed="false">ورزشی</button>
+          <button type="button" class="chip" aria-pressed="false">فرهنگی و هنری</button>
+          <button type="button" class="chip" aria-pressed="false">آموزشی</button>
+          <button type="button" class="chip" aria-pressed="false">حرفه‌ای و صنفی</button>
+          <button type="button" class="chip" aria-pressed="false">سبک زندگی</button>
+          <button type="button" class="chip" aria-pressed="false">دیگر</button>
+        </div>
+      </div>
+      <div class="fld">
+        <span class="lbl" id="l-size">تعداد تقریبی اعضا</span>
+        <div class="seg" role="group" aria-labelledby="l-size" data-choice="size">
+          <button type="button" class="sg" aria-pressed="false">کمتر از ۱۰۰</button>
+          <button type="button" class="sg" aria-pressed="false">۱۰۰ تا ۱٬۰۰۰</button>
+          <button type="button" class="sg" aria-pressed="false">۱٬۰۰۰ تا ۱۰٬۰۰۰</button>
+          <button type="button" class="sg" aria-pressed="false">بیشتر از ۱۰٬۰۰۰</button>
+        </div>
+      </div>
+      <div class="fld">
+        <label class="lbl" for="f-link">لینک کامیونیتی <small>(کانال، پیج یا وب‌سایت)</small></label>
+        <input class="inp" id="f-link" name="link" type="text" inputmode="url" placeholder="https://" dir="ltr">
+      </div>
+      <div class="fld">
+        <label class="lbl" for="f-about">چند خط درباره‌ٔ جهانت</label>
+        <textarea class="inp" id="f-about" name="about" placeholder="نقطه اشتراک شما در این کامیونیتی چیست؟ چه چیزی برای شما در این کامیونیتی ارزشمند است؟"></textarea>
+      </div>
+      <label class="check"><input type="checkbox" name="agree" checked><span>با <a href="../">قوانین و حریم خصوصی نیل</a> موافقم.</span></label>
+      <div class="actions">
+        <button class="btn-g" type="submit">ارسال درخواست</button>
+      </div>
+    </form>
+
+    <div class="done" role="status" hidden>
+      <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+      <h2>درخواستت رسید</h2>
+      <p>تیم نیل به‌زودی با شماره‌ای که دادی تماس می‌گیره تا درباره‌ی جهانت بیشتر بشنوه.</p>
+      <a class="btn-k" href="../">بازگشت به خانه</a>
+    </div>
+  </main>
+</div>
+</body>
+</html>

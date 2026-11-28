@@ -1,0 +1,7 @@
+/* Yekan Bakh, the NIL brand typeface for Persian copy */
+@font-face { font-family: "Yekan Bakh"; src: url("../assets/fonts/YekanBakh-Light.ttf") format("truetype"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Yekan Bakh"; src: url("../assets/fonts/YekanBakh-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Yekan Bakh"; src: url("../assets/fonts/YekanBakh-SemiBold.ttf") format("truetype"); font-weight: 500 600; font-display: swap; }
+@font-face { font-family: "Yekan Bakh"; src: url("../assets/fonts/YekanBakh-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Yekan Bakh"; src: url("../assets/fonts/YekanBakh-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Yekan Bakh"; src: url("../assets/fonts/YekanBakh-Black.ttf") format("truetype"); font-weight: 900; font-display: swap; }

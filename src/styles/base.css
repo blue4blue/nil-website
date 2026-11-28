@@ -1,0 +1,16 @@
+/* Shared by every page: Persian RTL ground, links, focus ring */
+[hidden] { display: none !important; }
+body { margin: 0; }
+a { color: #11170F; }
+a:hover { color: #000; }
+
+.page {
+  font-family: var(--font-fa);
+  color: #11170F;
+  background: #fff;
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+}
+.page * { box-sizing: border-box; }
+.page button, .page input, .page textarea { font-family: inherit; }
+.page :focus-visible { outline: 2px solid var(--focus-ring, #42601B); outline-offset: 2px; }
